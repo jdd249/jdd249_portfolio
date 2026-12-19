@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jake Dick’s Cornell MAE 4300 essay on engineering responsibility and the Boeing 737 MAX certification.">
+  <link rel="canonical" href="https://jdd249.github.io/jdd249_portfolio/2026-mae4300-737-max-ethics/">
+  <title>2026 MAE 4300 · Engineering Responsibility in the Boeing 737 MAX Certification | Jake Dick</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #142633;
+      --muted: #4c606d;
+      --blue: #075a77;
+      --line: #ccd9de;
+      --paper: #f5f8f8;
+      --night: #122631;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.7 system-ui, sans-serif; }
+    .wrap { width: min(100% - 2.5rem, 72rem); margin-inline: auto; }
+    .hero { color: #f6fafc; background: var(--night); }
+    .masthead {
+      display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+      gap: .25rem 1rem; border-bottom: 1px solid #3a515e; padding-block: 1.05rem;
+    }
+    .masthead strong { font-size: 1.05rem; }
+    .masthead a { color: #cfdee5; font-size: .9rem; }
+    .essay-header { padding-block: clamp(2rem, 6vw, 4.8rem); }
+    h1, h2 { line-height: 1.15; letter-spacing: -.035em; }
+    h1 { max-width: 24ch; margin: 0 0 1rem; font-size: clamp(2.1rem, 6vw, 4.5rem); }
+    .byline { margin: 0; color: #a5d8e8; }
+    article { width: min(100% - 2.5rem, 72ch); margin-inline: auto; padding-block: clamp(2rem, 5vw, 4rem); }
+    article p { margin: 0 0 1.25rem; }
+    h2 { font-size: clamp(1.4rem, 3vw, 1.85rem); margin: 2.3rem 0 .85rem; }
+    article a { color: var(--blue); text-underline-offset: .15em; }
+    li + li { margin-top: .65rem; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="masthead"><strong>Jake Dick · Engineering Portfolio</strong><a href="../2026-mae4272-blade-design/">Wind Turbine Blade Design</a></div>
+      <div class="essay-header">
+        <h1>Engineering Responsibility in the Boeing 737 MAX Certification</h1>
+        <p class="byline">Jake Dick · MAE 4300 Engineers and Society · Fall 2026</p>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article>
+      <p>When an aircraft safety assessment relies on pilots to correct a failure, the assessment depends on what the pilots can recognize and do in the time available to them. This was particularly important in the original Boeing 737 MAX because an erroneous reading from one sensor could trigger repeated nose-down trim commands while also creating other warnings in the cockpit. The Maneuvering Characteristics Augmentation System (MCAS) contributed to the crashes of Lion Air Flight 610 in 2018 and Ethiopian Airlines Flight 302 in 2019. While certification involves balancing technical, economic, and operational constraints, Boeing engineers responsible for the relevant compliance findings should have withheld sign-off until Boeing demonstrated that pilots could recover from repeated unintended MCAS activation under realistic conditions. [1, 2]</p>
+      <h2>Defining the ethical issue</h2>
+      <p>The 737 MAX case raises several questions about engineering responsibility. Should Boeing have explained the behavior of MCAS and its failure modes to pilots and airlines before the aircraft entered service? Should the Federal Aviation Administration (FAA) have directly reviewed changes that increased the system’s authority over stabilizer trim? And should the Boeing engineers responsible for the associated compliance findings have withheld sign-off? I focus on the third question because a compliance finding gave engineers an opportunity to ask for further evidence before the aircraft was approved. The other two questions are relevant because pilot information and training affect the validity of that evidence, and the FAA’s role affected who could review it. Pilots and passengers faced the consequences of a failure, while Boeing and the FAA were in a position to change the design or require additional testing.</p>
+      <p>In this case, sign-off refers to a favorable technical finding within an engineer’s authority. The FAA retained final authority to certify the aircraft and delegated some compliance findings. I consider a design safe enough for sign-off when the available evidence supports the assumptions on which recovery from a foreseeable failure depends. For MCAS, this includes evidence that crews can recognize unintended stabilizer movement and intervene while responding to the other cockpit indications caused by the same fault. [1, 3]</p>
+      <h2>The evidence for withholding sign-off</h2>
+      <p>MCAS was intended to achieve the desired handling characteristics in certain manual-flight conditions by commanding nose-down movement of the horizontal stabilizer. The original system used one angle-of-attack sensor at a time to determine whether to activate. Angle of attack describes the angle between an aircraft reference line and the oncoming airflow. By relying on a single sensor input, the system could interpret an erroneous reading as a high angle of attack and command nose-down trim when none was warranted. A pilot could use electric trim to counter the command, but if the erroneous input persisted, MCAS could activate again. In 2016, Boeing engineers discussed whether repeated commands could cause a pilot to keep countering the system while the aircraft accumulated a large trim error. This discussion matters because it shows that the concern was identifiable during development, before the accidents made its consequences apparent. [1, 2]</p>
+      <p>The National Transportation Safety Board (NTSB) identified a related limitation in the assumptions used to assess pilot response. An erroneous angle-of-attack reading could also produce several warnings and inconsistent instrument indications. A crew facing those indications has to determine which ones matter while controlling the aircraft. As a result, the time a pilot takes to respond to an isolated stabilizer movement provides limited evidence about how long a crew will take to respond to the full failure. A second sensor could help identify a disagreement, provided that the control logic responded safely to it. Pilot procedures and training could also improve recovery, provided that crews could recognize when to use them. Both possibilities would have to be evaluated with the aircraft and crew responding to the same simulated fault. [1]</p>
+      <p>The ASME Code of Ethics asks engineers to serve their employers faithfully and to give public safety priority in their professional duties. Boeing had legitimate reasons to contain development costs and limit the training burden for airlines. However, those considerations could only guide the choice among designs and procedures whose safety claims were supported by evidence. An engineer with access to the relevant information should have withheld the finding and requested independent testing of the final MCAS configuration. That testing should have exposed representative crews to a persistent erroneous sensor input, repeated trim commands, and simultaneous alerts, using the procedures and training crews would actually receive. Evidence of consistent recovery under those conditions would support sign-off. If crews could not recover in time, the result would give Boeing a basis for changing the design, the training, or both before testing again. [1, 4]</p>
+      <h2>Practical constraints and prevention</h2>
+      <p>The strongest constraint on an individual engineer was limited access to the evidence needed to assess the whole failure. A controls engineer could understand the trim commands without knowing what warnings would appear in the cockpit. Similarly, someone responsible for pilot training might have had an incomplete picture of the final control logic. The Department of Transportation’s Inspector General found that coordination gaps left some FAA staff unaware of changes to MCAS and their implications. Since the public record does not establish what each engineer knew, the appropriate response depends in part on the person’s role and access to information. An engineer who recognized only part of the failure sequence could still document the concern and raise it with someone who had access to the rest of the evidence. Schedule pressure and the risk of retaliation could make escalation difficult, which increased the responsibility of Boeing and the FAA to provide a channel where concerns could be reviewed. [2, 3]</p>
+      <p>By documenting safety concerns as a sequence of events, individual engineers can show what initiates a failure, how the system and operator respond, and what remains to be demonstrated. At the organizational level, Boeing could give an independent safety lead authority to keep a finding open and require a new assessment when a change expands a control system’s authority or changes what the crew is expected to do. Bringing controls engineers, human factors specialists, and pilots into that review would allow each group to evaluate the same failure. At the regulatory level, the FAA could retain direct review of findings involving such changes and require applicants to document how they validated assumptions about crew recognition and response when several warnings occur together. [1, 3]</p>
+      <p>Ultimately, the justification for withholding sign-off was that the assessment depended on timely pilot intervention under conditions that warranted further testing. The engineering lesson I take from this case is to trace a failure all the way to the person expected to intervene. By identifying what the operator will see, what action they will have to take, and how much time they will have, engineers can turn an assumption about human response into a question they can test before approving the design.</p>
+      <h2>References</h2>
+      <ol>
+<li>National Transportation Safety Board. <em>Assumptions Used in the Safety Assessment Process and the Effects of Multiple Alerts and Indications on Pilot Performance</em>. Safety Recommendation Report ASR-19-01, 2019. <a href="https://www.ntsb.gov/investigations/AccidentReports/Reports/ASR1901.pdf">Report</a></li>
+<li>U.S. House Committee on Transportation and Infrastructure. <em>The Design, Development &amp; Certification of the Boeing 737 MAX</em>, pp. 109–111. Final Committee Report, 2020. <a href="https://democrats-transportation.house.gov/imo/media/doc/2020.09.15%20FINAL%20737%20MAX%20Report%20for%20Public%20Release.pdf">Report</a></li>
+<li>U.S. Department of Transportation, Office of Inspector General. <em>Weaknesses in FAA’s Certification and Delegation Processes Hindered Its Oversight of the 737 MAX 8</em>. Report AV2021020, 2021. <a href="https://services.oig.dot.gov/library-item/38302">Report</a></li>
+<li>American Society of Mechanical Engineers. <em>Code of Ethics of Engineers</em>. Society Policy P-15.7, Fundamental Canons 1 and 4. <a href="https://www.asme.org/getmedia/3e165b2b-f7e7-4106-a772-5f0586d2268e/p-15-7-ethics.pdf">Code</a></li>
+</ol>
+    </article>
+  </main>
+</body>
+</html>
